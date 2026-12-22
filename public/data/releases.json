@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:51:53.518Z",
+  "generated_at": "2026-12-22T09:39:38.639Z",
   "source": "https://storage.googleapis.com/flutter_infra_release/releases/releases_linux.json",
   "channels": {
     "stable": [
@@ -1007,6 +1007,11 @@
         "version": "3.50.3",
         "released": "2026-12-10",
         "framework_sha": "493b58a7f990b9f69491a0116208c713946ece77"
+      },
+      {
+        "version": "3.50.4",
+        "released": "2026-12-21",
+        "framework_sha": "fd84ba6db81a704a5cc59ea539c3ecc244c930b3"
       }
     ],
     "beta": [
